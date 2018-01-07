@@ -1,0 +1,17 @@
+Blackjack game
+
+
+Made with JavaScript, jQuery, Bootstrap, and CSS
+
+
+
+
+
+
+
+![BlackJack 2](https://github.com/saiftg/BlackJack-Game-2/blob/master/CSS/BlackJack2.png)
+
+
+**Some bugs to fix:
+ The CurrentPot nee![Blackjack1](https://github.com/saiftg/BlackJack-Game-2/blob/master/CSS/BlackJack1.png)ds to be reset after every round
+ Need to add more styles and effects
